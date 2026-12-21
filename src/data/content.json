@@ -53,7 +53,9 @@
 			"category": "Web & System Development",
 			"items": [
 				"React.js",
-				"RESTful API Design",
+				"Fast API",
+				"Django",
+				"RESTful API Development",
 				"Real-time Streaming Architectures",
 				"Frontend-Backend Integration",
 				"Database Management"
@@ -258,6 +260,37 @@
 			],
 			"image": "/assets/projects/images/project-sherlock-holmes-rag.png",
 			"link": "https://github.com/PSewmuthu/sherlock-holmes-rag-system"
+		},
+
+		{
+			"id": "subtitle-ai",
+			"title": "Subtitle AI - AI-Powered, Context-Aware Subtitle Localization",
+			"type": "AI Engineering | Full-Stack Development",
+			"description": "An AI-powered subtitle localization platform that translates foreign-language subtitles into natural, conversational Sri Lankan Sinhala using context-aware LLM workflows, configurable AI providers, and advanced prompt engineering.",
+			"highlights": [
+				"Context-aware subtitle translation with surrounding dialogue and character information",
+				"Multi-LLM provider integration with configurable models and custom API endpoints",
+				"Three translation quality modes: Fast, Balanced, and Best",
+				"Natural Sinhala localization with English code-switching and customizable dialogue styles",
+				"Multi-format subtitle support (SRT, VTT, ASS, SSA) and automatic language detection",
+				"Concurrent multi-file processing with real-time SSE progress tracking",
+				"Intelligent rate limiting, retries, fallback models, and translation repair mechanisms",
+				"Individual and bulk subtitle downloads with ZIP export"
+			],
+			"tags": [
+				"Artificial Intelligence",
+				"Large Language Models",
+				"Prompt Engineering",
+				"Natural Language Processing",
+				"Python",
+				"FastAPI",
+				"React",
+				"TypeScript",
+				"OpenAI SDK",
+				"Docker"
+			],
+			"image": "/assets/projects/images/project-subtitle-ai.png",
+			"link": "https://github.com/PSewmuthu/subtitle-ai"
 		},
 		{
 			"id": "cifar10-vehicle",
